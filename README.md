@@ -24,14 +24,6 @@ Pinned and open apps, built-in search, music, calendar, AI usage, system stats, 
 - **Windows 11** and **Windows 10**: every feature. Live liquid glass needs Windows 10 version 2004 or later; on older builds the dock keeps a frosted surface.
 - **Windows 8.1**: experimental, not yet tested on a real PC. The dock starts with the frosted surface. It needs the WebView2 runtime (version 109, the last one for Windows 8.1) and the Universal C Runtime update (KB2999226).
 
-## Verify the download
-
-Each release's notes give the SHA-256 hash of the installers. To compare:
-
-```powershell
-Get-FileHash .\Lucent_*_x64-setup.exe -Algorithm SHA256
-```
-
 ## Good to know
 
 - **Ctrl + Alt + Shift + R** restores the Windows taskbar at any time (also: right-click the dock › "Restore and quit").
